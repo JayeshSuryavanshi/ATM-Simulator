@@ -1,0 +1,35 @@
+# Compiled class files
+*.class
+bin/
+
+# Build output
+target/
+out/
+build/
+
+# Packaged artifacts
+*.jar
+*.war
+*.ear
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# NetBeans
+nbproject/
+nbbuild/
+dist/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
