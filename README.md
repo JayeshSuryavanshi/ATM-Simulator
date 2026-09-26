@@ -17,23 +17,23 @@ statements.
 
 Based on the operations implemented in the source code, the simulator supports:
 
-- **Login / PIN authentication** — validates the entered account number and PIN against
+- **Login / PIN authentication**: validates the entered account number and PIN against
   the `Account` table (`login.java`).
-- **Check Balance** — displays the current and savings balances for the account
+- **Check Balance**: displays the current and savings balances for the account
   (`CheckBalance.java`).
-- **Withdraw** — withdraws funds from the savings or current balance, in multiples of 100
+- **Withdraw**: withdraws funds from the savings or current balance, in multiples of 100
   (`Withdraw.java`).
-- **Deposit** — deposits funds into the savings or current balance, in multiples of 100
+- **Deposit**: deposits funds into the savings or current balance, in multiples of 100
   (`Deposit.java`).
-- **Transfer Money** — transfers funds from the logged-in account to another account
+- **Transfer Money**: transfers funds from the logged-in account to another account
   number (`Transfer.java`).
-- **Change PIN** — updates the account PIN after verifying the old PIN
+- **Change PIN**: updates the account PIN after verifying the old PIN
   (`ChangePin.java`).
-- **Mini Statement** — shows recent transactions (last month) in a table
+- **Mini Statement**: shows recent transactions (last month) in a table
   (`Statement.java`).
-- **Order Cheque Book** — places a cheque book order, displaying the delivery address
+- **Order Cheque Book**: places a cheque book order, displaying the delivery address
   pulled from the customer record (`OrderSlip.java`).
-- **Exit** — closes the session.
+- **Exit**: closes the session.
 
 The main menu wiring for these operations lives in `Menu.java`, and `Atm.java` is the
 program entry point.
@@ -51,12 +51,12 @@ program entry point.
 
 The schema is defined in `ATM Simulator/Database_schema.txt` and consists of four tables:
 
-- **Customer** — `customerId`, `customerName`, `residence`, `street`, `city`, `state`,
+- **Customer**: `customerId`, `customerName`, `residence`, `street`, `city`, `state`,
   `contact`
-- **Account** — `accountNumber`, `customerId`, `pin`, `savingBalance`, `currentBalance`
-- **Transaction** — `transactionId`, `accountNumber`, `transactionDateTime`,
+- **Account**: `accountNumber`, `customerId`, `pin`, `savingBalance`, `currentBalance`
+- **Transaction**: `transactionId`, `accountNumber`, `transactionDateTime`,
   `transactionType`, `accountType`, `receiver`, `transactionAmount`, `sender`
-- **OrderChequeBook** — `accountNumber`, `orderDateTime`
+- **OrderChequeBook**: `accountNumber`, `orderDateTime`
 
 The database is expected to be named `ATM`.
 
